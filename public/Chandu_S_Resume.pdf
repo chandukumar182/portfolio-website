@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1474 >>
+stream
+BT
+/F2 22 Tf
+1 0 0 1 54 745 Tm
+(CHANDU S) Tj
+/F1 12 Tf
+1 0 0 1 54 724 Tm
+(B.Tech AIML Student | REVA University) Tj
+/F1 10 Tf
+1 0 0 1 54 704 Tm
+(Email: schandukumar82@gmail.com  |  GitHub: github.com/chandukumar182) Tj
+/F1 10 Tf
+1 0 0 1 54 690 Tm
+(LinkedIn: linkedin.com/in/s-chandu-kumar-8530573b4) Tj
+/F2 13 Tf
+1 0 0 1 54 656 Tm
+(PROFILE) Tj
+/F1 10.5 Tf
+1 0 0 1 54 638 Tm
+(A motivated Artificial Intelligence and Machine Learning student who enjoys) Tj
+/F1 10.5 Tf
+1 0 0 1 54 623 Tm
+(building simple, useful projects with Python and web technologies.) Tj
+/F2 13 Tf
+1 0 0 1 54 588 Tm
+(EDUCATION) Tj
+/F2 10.5 Tf
+1 0 0 1 54 570 Tm
+(B.Tech in Artificial Intelligence & Machine Learning - REVA University) Tj
+/F1 10 Tf
+1 0 0 1 54 555 Tm
+(CGPA: 8.6) Tj
+/F1 10.5 Tf
+1 0 0 1 54 534 Tm
+(Class XII - 75%) Tj
+/F1 10.5 Tf
+1 0 0 1 54 518 Tm
+(Class X - 82%) Tj
+/F2 13 Tf
+1 0 0 1 54 482 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10.5 Tf
+1 0 0 1 54 464 Tm
+(Python, HTML, CSS, Git, GitHub) Tj
+/F2 13 Tf
+1 0 0 1 54 428 Tm
+(PROJECTS) Tj
+/F2 10.5 Tf
+1 0 0 1 54 410 Tm
+(1. Expense Tracker \(Python Command-Line App\)) Tj
+/F1 10 Tf
+1 0 0 1 54 395 Tm
+(A Python command-line app to add expenses and see the total.) Tj
+/F1 9.5 Tf
+1 0 0 1 54 381 Tm
+(GitHub: https://github.com/chandukumar182/expense-tracker) Tj
+/F2 10.5 Tf
+1 0 0 1 54 356 Tm
+(2. To-Do List \(Web Application\)) Tj
+/F1 10 Tf
+1 0 0 1 54 341 Tm
+(A web app with full CRUD operations built using Google AI Studio.) Tj
+ET
+0.75 w 54 676 m 558 676 l S
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001776 00000 n 
+0000001846 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1921
+%%EOF
